@@ -21,7 +21,7 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://karthikcm.vercel.app"),
+  metadataBase: new URL("https://karthik-portfolio-rosy.vercel.app"),
   title: "Karthik C M | B.Tech CSE · Software, Mobile & AI Developer",
   description:
     "Personal portfolio of Karthik C M — B.Tech CSE student at Sapthagiri NPS University (9.0 CGPA) building AI-driven web & mobile applications, Placement AI, KAURA, and full-stack cloud systems.",

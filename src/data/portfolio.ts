@@ -27,7 +27,7 @@ export const PROFILE = {
   linkedinHandle: "karthik-c-m-8735893a0",
   github: "https://github.com/karthikachar56",
   githubHandle: "karthikachar56",
-  website: "https://karthikcm.vercel.app",
+  website: "https://karthik-portfolio-rosy.vercel.app",
   summary:
     "Results-driven and detail-oriented Computer Science and Engineering student (9.0 CGPA) with hands-on experience building AI-driven web and mobile applications, RESTful APIs, and cloud database systems.",
   aboutBio: [
