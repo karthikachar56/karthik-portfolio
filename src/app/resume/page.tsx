@@ -12,11 +12,11 @@ export default function ResumePage() {
   const resumeProjects = PROJECTS.slice(0, 6);
 
   return (
-    <div className="min-h-screen bg-slate-100 py-8 dark:bg-[#060913] print:bg-white print:py-0">
+    <div className="min-h-screen bg-[#f2f6fc] py-8 dark:bg-[#070c18] print:bg-white print:py-0">
       <div className="no-print mx-auto mb-6 flex max-w-4xl items-center justify-between px-4">
         <Link
           href="/"
-          className="inline-flex items-center gap-2 rounded-xl border border-slate-300 bg-white px-4 py-2 text-sm font-semibold text-slate-700 transition-colors hover:bg-slate-50 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-200"
+          className="inline-flex items-center gap-2 rounded-xl border border-[#d6e3f8] bg-white px-4 py-2 text-sm font-semibold text-[#1e3a5f] transition-colors hover:bg-[#f6f9ff] dark:border-slate-700 dark:bg-slate-900 dark:text-slate-200"
         >
           <ArrowLeft className="h-4 w-4" />
           <span>Back to Portfolio</span>

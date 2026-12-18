@@ -55,8 +55,10 @@ const themeInitScript = `
 (function() {
   try {
     var saved = localStorage.getItem('karthik-theme');
-    if (saved === 'dark' || (!saved && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+    if (saved === 'dark') {
       document.documentElement.classList.add('dark');
+    } else {
+      document.documentElement.classList.remove('dark');
     }
   } catch (e) {}
 })();
@@ -76,7 +78,7 @@ export default function RootLayout({
       <head>
         <script dangerouslySetInnerHTML={{ __html: themeInitScript }} />
       </head>
-      <body className="min-h-screen bg-slate-50 text-slate-900 antialiased transition-colors duration-200 dark:bg-[#060913] dark:text-slate-100">
+      <body className="min-h-screen bg-[#f2f6fc] text-[#0f2342] antialiased transition-colors duration-200 dark:bg-[#070c18] dark:text-slate-100">
         {children}
       </body>
     </html>

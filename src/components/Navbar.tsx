@@ -44,23 +44,23 @@ export function Navbar() {
     <header
       className={`no-print fixed inset-x-0 top-0 z-40 transition-all duration-300 ${
         scrolled
-          ? "border-b border-slate-200/80 bg-white/85 shadow-sm backdrop-blur-xl dark:border-slate-800/80 dark:bg-[#060913]/85"
+          ? "border-b border-[#d6e3f8] bg-[#f4f8ff]/90 shadow-sm shadow-blue-950/5 backdrop-blur-xl dark:border-slate-800/80 dark:bg-[#070c18]/85"
           : "bg-transparent"
       }`}
     >
       <div
         aria-hidden="true"
-        className="h-0.5 bg-gradient-to-r from-blue-600 via-cyan-500 to-emerald-500 transition-[width] duration-75"
+        className="h-0.5 bg-gradient-to-r from-[#1e3a8a] via-[#1d4ed8] to-[#0284c7] transition-[width] duration-75"
         style={{ width: `${progress}%` }}
       />
 
       <div className="mx-auto flex h-16 max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
         <a
           href="#home"
-          className="font-display flex items-center gap-1.5 text-lg font-extrabold tracking-tight text-slate-900 dark:text-white"
+          className="font-display flex items-center gap-1.5 text-lg font-extrabold tracking-tight text-[#0b1f3a] dark:text-white"
         >
           <span>KARTHIK</span>
-          <span className="inline-block h-2 w-2 rounded-full bg-blue-600 dark:bg-blue-400" />
+          <span className="inline-block h-2 w-2 rounded-full bg-[#1d4ed8] dark:bg-blue-400" />
         </a>
 
         <nav className="hidden items-center gap-1 lg:flex" aria-label="Primary Navigation">
@@ -68,7 +68,7 @@ export function Navbar() {
             <a
               key={item.href}
               href={item.href}
-              className="rounded-lg px-3 py-2 text-sm font-medium text-slate-600 transition-colors hover:bg-slate-100 hover:text-slate-950 dark:text-slate-300 dark:hover:bg-slate-800/70 dark:hover:text-white"
+              className="rounded-lg px-3 py-2 text-sm font-medium text-[#3b5270] transition-colors hover:bg-[#e7f0fd] hover:text-[#0b1f3a] dark:text-slate-300 dark:hover:bg-slate-800/70 dark:hover:text-white"
             >
               {item.label}
             </a>
@@ -80,7 +80,7 @@ export function Navbar() {
             type="button"
             onClick={toggleTheme}
             aria-label="Toggle color theme"
-            className="inline-flex h-9 w-9 items-center justify-center rounded-lg border border-slate-200 bg-white text-slate-700 transition-colors hover:bg-slate-100 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-200 dark:hover:bg-slate-800"
+            className="inline-flex h-9 w-9 items-center justify-center rounded-lg border border-[#d6e3f8] bg-white text-[#23406e] transition-colors hover:bg-[#eef4ff] dark:border-slate-800 dark:bg-slate-900 dark:text-slate-200 dark:hover:bg-slate-800"
           >
             <Sun className="hidden h-4 w-4 dark:block" />
             <Moon className="block h-4 w-4 dark:hidden" />
@@ -88,7 +88,7 @@ export function Navbar() {
 
           <Link
             href="/resume"
-            className="hidden items-center gap-1.5 rounded-lg border border-slate-200 bg-white px-3.5 py-2 text-sm font-semibold text-slate-700 transition-colors hover:border-blue-300 hover:text-blue-700 sm:inline-flex dark:border-slate-800 dark:bg-slate-900 dark:text-slate-200 dark:hover:border-blue-500/40 dark:hover:text-blue-400"
+            className="hidden items-center gap-1.5 rounded-lg border border-[#d6e3f8] bg-white px-3.5 py-2 text-sm font-semibold text-[#1e3a5f] transition-colors hover:border-[#93b4f5] hover:bg-[#f6f9ff] hover:text-[#1d4ed8] sm:inline-flex dark:border-slate-800 dark:bg-slate-900 dark:text-slate-200 dark:hover:border-blue-500/40 dark:hover:text-blue-400"
           >
             <FileText className="h-4 w-4" />
             <span>Resume</span>
@@ -96,7 +96,7 @@ export function Navbar() {
 
           <a
             href="#contact"
-            className="hidden items-center gap-1.5 rounded-lg bg-blue-700 px-3.5 py-2 text-sm font-semibold text-white shadow-sm transition-all hover:bg-blue-800 sm:inline-flex dark:bg-blue-600 dark:hover:bg-blue-500"
+            className="hidden items-center gap-1.5 rounded-lg bg-[#1e3a8a] px-3.5 py-2 text-sm font-semibold text-white shadow-sm shadow-blue-900/15 transition-all hover:bg-[#1d4ed8] sm:inline-flex dark:bg-blue-600 dark:hover:bg-blue-500"
           >
             <Send className="h-3.5 w-3.5" />
             <span>Get in Touch</span>
@@ -107,7 +107,7 @@ export function Navbar() {
             onClick={() => setMobileOpen((prev) => !prev)}
             aria-label="Toggle menu"
             aria-expanded={mobileOpen}
-            className="inline-flex h-9 w-9 items-center justify-center rounded-lg border border-slate-200 bg-white text-slate-700 lg:hidden dark:border-slate-800 dark:bg-slate-900 dark:text-slate-200"
+            className="inline-flex h-9 w-9 items-center justify-center rounded-lg border border-[#d6e3f8] bg-white text-[#1e3a5f] lg:hidden dark:border-slate-800 dark:bg-slate-900 dark:text-slate-200"
           >
             {mobileOpen ? <X className="h-4 w-4" /> : <Menu className="h-4 w-4" />}
           </button>
@@ -115,23 +115,23 @@ export function Navbar() {
       </div>
 
       {mobileOpen ? (
-        <div className="border-t border-slate-200 bg-white px-4 py-4 shadow-lg lg:hidden dark:border-slate-800 dark:bg-[#0b1120]">
+        <div className="border-t border-[#d6e3f8] bg-[#f8fbff] px-4 py-4 shadow-lg lg:hidden dark:border-slate-800 dark:bg-[#0b1120]">
           <div className="flex flex-col gap-1">
             {NAV_ITEMS.map((item) => (
               <a
                 key={item.href}
                 href={item.href}
                 onClick={() => setMobileOpen(false)}
-                className="rounded-lg px-3 py-2.5 text-sm font-medium text-slate-700 hover:bg-slate-100 dark:text-slate-200 dark:hover:bg-slate-800"
+                className="rounded-lg px-3 py-2.5 text-sm font-medium text-[#1e3a5f] hover:bg-[#e7f0fd] dark:text-slate-200 dark:hover:bg-slate-800"
               >
                 {item.label}
               </a>
             ))}
-            <div className="mt-2 flex gap-2 border-t border-slate-200 pt-3 dark:border-slate-800">
+            <div className="mt-2 flex gap-2 border-t border-[#d6e3f8] pt-3 dark:border-slate-800">
               <Link
                 href="/resume"
                 onClick={() => setMobileOpen(false)}
-                className="flex flex-1 items-center justify-center gap-1.5 rounded-lg border border-slate-200 px-3 py-2 text-sm font-semibold text-slate-700 dark:border-slate-700 dark:text-slate-200"
+                className="flex flex-1 items-center justify-center gap-1.5 rounded-lg border border-[#d6e3f8] bg-white px-3 py-2 text-sm font-semibold text-[#1e3a5f] dark:border-slate-700 dark:text-slate-200"
               >
                 <FileText className="h-4 w-4" />
                 Resume
@@ -139,7 +139,7 @@ export function Navbar() {
               <a
                 href="#contact"
                 onClick={() => setMobileOpen(false)}
-                className="flex flex-1 items-center justify-center gap-1.5 rounded-lg bg-blue-700 px-3 py-2 text-sm font-semibold text-white"
+                className="flex flex-1 items-center justify-center gap-1.5 rounded-lg bg-[#1e3a8a] px-3 py-2 text-sm font-semibold text-white"
               >
                 <Send className="h-3.5 w-3.5" />
                 Contact

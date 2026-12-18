@@ -51,11 +51,11 @@ export function CopyToastProvider({ children }: { children: React.ReactNode }) {
       <div
         role="status"
         aria-live="polite"
-        className={`no-print fixed bottom-6 right-6 z-50 flex items-center gap-2.5 rounded-xl border border-emerald-500/30 bg-slate-900 px-4 py-3 text-sm font-medium text-white shadow-2xl transition-all duration-300 dark:border-emerald-400/30 dark:bg-slate-800 ${
+        className={`no-print fixed bottom-6 right-6 z-50 flex items-center gap-2.5 rounded-xl border border-blue-400/30 bg-[#0f294a] px-4 py-3 text-sm font-medium text-white shadow-2xl transition-all duration-300 dark:border-blue-400/30 dark:bg-slate-800 ${
           toastMsg ? "translate-y-0 opacity-100" : "pointer-events-none translate-y-4 opacity-0"
         }`}
       >
-        <CheckCircle2 className="h-4 w-4 shrink-0 text-emerald-400" />
+        <CheckCircle2 className="h-4 w-4 shrink-0 text-sky-300" />
         <span>{toastMsg}</span>
       </div>
     </ToastContext.Provider>
